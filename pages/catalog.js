@@ -21,6 +21,12 @@ export default function CatalogPage() {
       <p className={styles.eyebrow}>Service robot examples</p>
       <h2 id="catalogue-examples">Browse service platforms</h2>
       <p className={styles.disclaimer}>Examples are a starting point. Ask us to confirm current availability, specifications and suitability before choosing a model.</p>
+      <div className={styles.editorialHero} style={{borderRadius:".45rem", margin:"1.5rem 0 2rem", padding:"clamp(1.25rem,4vw,2.5rem)"}}>
+        <p className={styles.eyebrow}>Find the right fit</p>
+        <h3 style={{fontSize:"clamp(1.35rem,3vw,2rem)", marginBottom:".55rem"}}>Don’t see a robot for the service you need?</h3>
+        <p>Tell us what you need it to do. Let’s find the right one for your site.</p>
+        <Link className={styles.cta} href="/?enquiry=assessment#consult">Book a consultation</Link>
+      </div>
       <ProductCatalog />
     </section>
   </main>;
