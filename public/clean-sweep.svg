@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="title desc"><title id="title">Warehouse sweeping</title><desc id="desc">An illustrative commercial sweeper collects dry debris from a clear aisle between warehouse racks. This is not a specific model.</desc>
+<defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#dbe2d1"/><stop offset="1" stop-color="#f3efdf"/></linearGradient></defs>
+<path fill="#cfdbc7" d="M0 0h720v440H0z"/><path fill="#e4eadd" d="M248 0h224v262H248z"/>
+<path fill="url(#f)" d="M0 224h720v216H0z"/>
+<path d="M41 418 302 238m374 180L422 238" stroke="#bf9e61" stroke-width="3" opacity=".85"/>
+<path d="M0 36 259 108v151L0 354Z" fill="#25493d"/><path d="M720 36 461 108v151l259 95Z" fill="#25493d"/>
+<g fill="#647662"><path d="m0 94 259 53v11L0 118zm0 82 259 12v10L0 202zm0 85 259-32v10L0 288z"/><path d="m720 94-259 53v11l259-40zm0 82-259 12v10l259 4zm0 85-259-32v10l259 49z"/></g>
+<g fill="#ba9866" stroke="#e2c792" stroke-width="1"><path d="m20 53 55 14v41l-55-11zM91 73l50 13v37l-50-11zM170 94l35 10v30l-35-8zM24 119l58 10v49l-58-2zM100 133l51 9v38l-51-2zM189 149l37 8v27l-37-2zM25 200h69v50l-69 12zM111 200l49-1v41l-49 8zM193 199l31-1v31l-31 5z"/><path d="m700 53-55 14v41l55-11zm-71 20-50 13v37l50-11zm-79 21-35 10v30l35-8zm146 25-58 10v49l58-2zm-76 14-51 9v38l51-2zm-89 16-37 8v27l37-2zm164 51h-69v50l69 12zm-86 0-49-1v41l49 8zm-82-1-31-1v31l31 5z"/></g>
+<g stroke="#cdac73" fill="none"><path d="M8 37v319M160 81v220M256 104v159M712 37v319M560 81v220M464 104v159" stroke-width="5"/><path d="M17 45v300M169 88v204M703 45v300M551 88v204" opacity=".35"/></g>
+<path fill="#bdd0bb" d="M312 121h96v103h-96z"/><path d="M323 132h74v83h-74z" fill="#91ac98"/><path d="M323 151h74m-74 16h74m-74 16h74m-74 16h74" fill="none" stroke="#c3d2bf" stroke-width="2"/>
+<path d="M283 42h154m-132 25h110m-88 21h66" stroke="#f9f6e8" stroke-width="4" stroke-linecap="round"/>
+<path d="M60 398c135-29 254-54 374-53" fill="none" stroke="#94ae97" stroke-width="15" opacity=".46"/>
+<g fill="#a48a5c"><circle cx="447" cy="383" r="2"/><circle cx="471" cy="379" r="3"/><circle cx="481" cy="389" r="2"/><circle cx="502" cy="381" r="2"/><circle cx="549" cy="391" r="2.5"/><circle cx="566" cy="380" r="2"/></g>
+<g transform="translate(271 250)">
+<ellipse cx="83" cy="124" rx="122" ry="21" fill="#25473a" opacity=".2"/>
+<path d="M8 94c4-26 28-37 52-37h84c25 0 48 11 54 33l2 17c-3 16-18 23-41 24H33C8 131-3 122-3 109Z" fill="#183e33"/>
+<path d="M14 100V71C14 36 39 18 74 17h61c28 1 48 13 52 44l2 23c-11 20-39 25-69 25H48c-17 0-30-4-34-9Z" fill="#436d57" stroke="#e9dfbf" stroke-width="1.5"/>
+<path d="M39 26c12-8 22-8 35-9h61c24 1 42 10 49 32-24 11-112 17-145-1Z" fill="#e7dec3"/>
+<path d="M28 101c31 15 110 15 154-8" fill="none" stroke="#9cbb9d" stroke-width="2"/>
+<path d="M100 27V14c0-5 4-8 9-8h24c6 0 9 4 9 8v12c-14 6-30 7-42 1Z" fill="#173b31"/>
+<path d="M107 20h25M162 76h15" stroke="#d8b67a" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="180" cy="123" rx="31" ry="8" fill="#c6a36b"/>
+<g stroke="#8a714c" stroke-width="1.5"><path d="m180 123 34 2m-34-2 29 7m-29-7 18 9m-18-9 5 11m-5-11-8 10m8-10-21 8m21-8-30 5"/></g>
+</g></svg>

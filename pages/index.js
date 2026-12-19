@@ -1,5 +1,6 @@
 // pages/index.js
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { useRouter } from "next/router";
 import Head from "next/head";
 import Link from "next/link";
 import SpringleHomeLead from "../components/SpringleHomeLead";
@@ -9,6 +10,14 @@ import Footer from "../components/Footer";
 export default function Home() {
   // Consultation form state
   const [formStatus, setFormStatus] = useState(null);
+  const [interest, setInterest] = useState("");
+  const router = useRouter();
+  const enquiry = router.query.enquiry;
+  const enquiryTypes = { assessment: "Site fit assessment", rental: "Robot as a Service", purchase: "Outright purchase", support: "Springle Care and support" };
+
+  useEffect(() => {
+    if (typeof enquiry === "string" && ["assessment", "rental", "purchase", "support"].includes(enquiry)) setInterest(enquiry);
+  }, [enquiry]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -19,7 +28,7 @@ export default function Home() {
       email: e.target.email.value,
       org: e.target.org.value,
       location: e.target.location.value,
-      description: e.target.description.value,
+      description: [enquiryTypes[interest] ? `Enquiry type: ${enquiryTypes[interest]}` : "", e.target.description.value].filter(Boolean).join("\n\n"),
     };
 
     try {
@@ -36,7 +45,7 @@ export default function Home() {
         setFormStatus("error");
       }
     } catch (err) {
-      console.error(err);
+      console.error("Enquiry request failed", err);
       setFormStatus("error");
     }
   };
@@ -234,9 +243,14 @@ export default function Home() {
         >
           <div style={{ maxWidth: 1100, margin: "0 auto" }}>
             <h2 style={{ color: "#2E7D32", marginBottom: 12, fontSize: 28 }}>
-              Book a site assessment
+              Tell us what you need
             </h2>
             <form onSubmit={handleSubmit} style={{ display: "grid", gap: 12, maxWidth: 560 }}>
+              <label htmlFor="enquiry-type">What can we help with?</label>
+              <select id="enquiry-type" name="enquiryType" value={interest} onChange={e => setInterest(e.target.value)} style={inputStyle} required>
+                <option value="" disabled>Select an enquiry type</option>
+                {Object.entries(enquiryTypes).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+              </select>
               <input name="name" aria-label="Name" placeholder="Name" required style={inputStyle} />
               <input name="phone" type="tel" aria-label="Phone" placeholder="Phone" required style={inputStyle} />
               <input name="email" aria-label="Email address" placeholder="Email address" type="email" required style={inputStyle} />
@@ -277,7 +291,7 @@ export default function Home() {
                     borderRadius: 8,
                   }}
                 >
-                  Oops — something went wrong.
+                  We couldn’t send your enquiry. Please try again or email info@springlerobotics.com.au.
                 </div>
               )}
             </form>
@@ -331,7 +345,7 @@ export default function Home() {
                 <strong>How much does a robot waiter cost in Sydney?</strong> Costs vary based on leasing plans and features
               </li>
               <li style={{ marginBottom: 10 }}>
-                <strong>Can I lease a service robot in Australia?</strong> Yes, flexible leasing and pilot programs are available.
+                <strong>Can I rent or buy a robot?</strong> Yes. We offer managed rental and outright purchase, or you can start with a site fit assessment.
               </li>
               <li style={{ marginBottom: 10 }}>
                 <strong>How do delivery robots improve efficiency?</strong> They reduce manual workload and speed up service.

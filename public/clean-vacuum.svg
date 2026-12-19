@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="title desc"><title id="title">Carpet vacuuming</title><desc id="desc">An illustrative low-profile robotic vacuum makes orderly passes across a carpeted shared space. This is not a specific model.</desc>
+<defs><pattern id="tuft" width="7" height="6" patternUnits="userSpaceOnUse"><path d="M2 2h2m1 3h1" stroke="#d2dbc5" stroke-width="1" opacity=".65"/></pattern></defs>
+<path fill="#f5edd8" d="M0 0h720v440H0z"/>
+<path d="M0 0h720v254H0z" fill="#e7e9d6"/>
+<path d="M0 0h178v251H0z" fill="#2e5143"/>
+<path d="M178 0h8v251h-8z" fill="#ab8c55"/>
+<path d="M210 36h286v177H210Z" fill="#314f44"/>
+<path d="M218 44h270v161H218z" fill="#b9ceba"/>
+<path d="M218 155c58-31 113-29 147-13 48-29 82-50 123-43v106H218Z" fill="#8eae93"/>
+<path d="M218 178c85-25 121 4 178-22 34-15 61-21 92-15v64H218Z" fill="#aabfa6"/>
+<path d="M307 44v161m91-161v161M218 102h270" stroke="#456451" stroke-width="4"/>
+<path d="M223 53h77v3h-77zm88 0h79v3h-79zm92 0h76v3h-76z" fill="#e5ebdb" opacity=".6"/>
+<path d="M503 21h217v232H503z" fill="#ece3ce"/>
+<g fill="#9b7953"><path d="M523 51h192v6H523zm0 49h192v6H523zm0 49h192v6H523zm0 49h192v6H523z"/></g>
+<g fill="#3c6650"><path d="M529 27h8v24h-8zm23 3h9v21h-9zm77 2h14v19h-14zm31 1h8v18h-8zm-113 45h13v22h-13zm44-1h9v23h-9zm30 3h11v20h-11zm63-1h13v21h-13zm-142 46h10v24h-10zm29 1h9v23h-9zm78-1h9v24h-9zm17 2h11v22h-11zm-117 48h12v23h-12zm37 0h8v23h-8zm31 4h12v19h-12z"/></g>
+<g fill="#b2925b"><path d="M539 32h9v19h-9zm90 40h7v28h-7zm-49 54h9v23h-9zm85 50h9v22h-9z"/></g>
+<path fill="#aa875e" d="M0 244h720v10H0z"/>
+<path d="M0 254h720v186H0z" fill="#678670"/>
+<path d="M0 254h720v186H0z" fill="url(#tuft)"/>
+<path d="M83 440h100l234-186h-43zm116 0h104l165-186h-45zm120 0h110l101-186h-46zm123 0h110l40-186h-45z" fill="#a5ba9f" opacity=".56"/>
+<g transform="translate(55 192)"><path d="M0 50V19a18 18 0 0 1 18-18h50a17 17 0 0 1 17 17v39H0Z" fill="#d6bc8b"/><path d="M-5 49h100v20H-5z" fill="#c4a177"/><path d="M2 69h6v18H2zm81 0h6v18h-6z" fill="#294c3d"/><path d="M14 46h68" stroke="#f2e6c8" stroke-width="2"/></g>
+<g transform="translate(330 296)">
+<ellipse cx="72" cy="83" rx="110" ry="21" fill="#254639" opacity=".25"/>
+<path d="M-24 64v10c4 24 153 36 189 6 5-4 7-10 7-19Z" fill="#193c32"/>
+<ellipse cx="74" cy="62" rx="98" ry="36" fill="#46725b" stroke="#234b3a" stroke-width="2"/>
+<path d="M-9 53c9-14 43-26 82-26 35 0 65 7 81 19-13 13-39 20-77 22-37 1-67-5-86-15Z" fill="#e9e3c9"/>
+<ellipse cx="77" cy="45" rx="29" ry="9" fill="#c5d2b8"/>
+<path d="M64 45h25m30 33h23" stroke="#c6a16a" stroke-width="3" stroke-linecap="round"/>
+<path d="M-9 65c12 14 44 20 79 21" stroke="#aac1a3" stroke-width="2" fill="none"/>
+</g></svg>
