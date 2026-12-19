@@ -58,7 +58,10 @@ export default function SpringleHomeLead() {
             <p>Clear dishes and deliver food, room-service orders, guest amenities and supplies around hotels, restaurants and venues.</p><Link className={styles.textLink} href="/move">Explore Springle Move →</Link></div>
           </article>
           <article className={styles.card}>
-            <div className={styles.product}><Image src="/clean-scrub.svg" width={174} height={145} alt="Illustration of commercial floor scrubbing" /></div>
+            <figure className={styles.product}>
+              <Image src="/clean-home-illustration.webp" width={320} height={240} sizes="(max-width: 345px) 140px, (max-width: 760px) 32vw, 200px" alt="Fictional ivory and sage-green commercial floor scrubber" />
+              <figcaption style={{ fontSize: ".68rem", color: "var(--muted)", textAlign: "center" }}>Illustration only</figcaption>
+            </figure>
             <div><p className={styles.eyebrow}>Large-space commercial cleaning</p><h3>Springle Clean</h3>
             <p>From scrubbing hard floors to sweeping warehouses and vacuuming commercial carpet, we assess your site and recommend the right robot for the job.</p><Link className={styles.textLink} href="/clean">Explore Springle Clean →</Link></div>
           </article>
