@@ -3,8 +3,29 @@ import { useState } from "react";
 import styles from "../styles/SpringleHome.module.css";
 
 const links = [
-  ["#solutions", "Solutions"], ["#case-studies", "Our work"], ["#about", "About"],
+  ["#solutions", "Solutions"], ["#ways-to-work", "Ways to work"], ["#case-studies", "Our work"],
   ["/catalog", "Catalogue"], ["/press", "Press"], ["#consult", "Book an assessment"],
+];
+
+const engagementOptions = [
+  {
+    title: "Robot as a Service",
+    subtitle: "A managed rental",
+    copy: "Put robots to work without buying the equipment upfront. We agree the rental term, deployment, training and ongoing support around your site and fleet.",
+    cta: "Discuss rental",
+  },
+  {
+    title: "Outright purchase",
+    subtitle: "Own your robots",
+    copy: "Buy the robots that fit your operation. We can help with setup, staff training and a Springle Care plan for ongoing maintenance and support.",
+    cta: "Discuss purchase",
+  },
+  {
+    title: "Site fit assessment",
+    subtitle: "Start with the workflow",
+    copy: "Not sure where to start? We walk the site, review routes and workloads, and recommend whether a robot trial makes sense before you commit.",
+    cta: "Book an assessment",
+  },
 ];
 
 export default function SpringleHomeLead() {
@@ -55,6 +76,35 @@ export default function SpringleHomeLead() {
             <div><p className={styles.eyebrow}>Large-space commercial cleaning</p><h3>Springle Clean</h3>
             <p>Clean floors in hotel lobbies, restaurants, sports complexes, shopping centres, universities and warehouses.</p></div>
           </article>
+        </div>
+        <article className={styles.card} id="springle-care" style={{ marginTop: "1.25rem", background: "#e8ede5" }}>
+          <div className={styles.product} aria-hidden="true" style={{ textAlign: "center", color: "var(--evergreen)" }}>
+            <svg width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ maxWidth: "100%" }}>
+              <path d="M32 6c7 5 14 7 22 8v13c0 15-8 24-22 31C18 51 10 42 10 27V14c8-1 15-3 22-8Z" />
+              <path d="m22 32 7 7 13-14" />
+            </svg>
+          </div>
+          <div>
+            <p className={styles.eyebrow}>Maintenance &amp; support</p>
+            <h3>Springle Care</h3>
+            <p><strong>Keep your robots ready for the next shift.</strong> Springle Care is our aftercare service for Springle robots. We help prevent avoidable downtime with planned servicing and routine checks. If a robot stops behaving as expected, we help your team troubleshoot and coordinate repairs when needed. We agree the service schedule and support coverage with you upfront.</p>
+          </div>
+        </article>
+      </section>
+      <section id="ways-to-work" style={{ background: "#fffef9" }}>
+        <div className={styles.section}>
+          <p className={styles.eyebrow}>Ways to work with Springle</p>
+          <h2>Rent, buy or assess the fit first.</h2>
+          <div className={styles.steps}>
+            {engagementOptions.map(({ title, subtitle, copy, cta }) => (
+              <div key={title}>
+                <p className={styles.eyebrow} style={{ marginBottom: ".55rem", color: "#4e654d" }}>{subtitle}</p>
+                <h3>{title}</h3>
+                <p>{copy}</p>
+                <a href="#consult" style={{ display: "inline-block", marginTop: "1rem", color: "var(--evergreen)", fontWeight: 700, textUnderlineOffset: ".25rem" }}>{cta} <span aria-hidden="true">→</span></a>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
       <section id="about" className={styles.process}>
