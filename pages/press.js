@@ -37,7 +37,7 @@ export default function Press() {
         </article>
         <article className={styles.editorialCard}>
           <figure>
-            <Image src="/springle-roboleaders-venue.jpg" alt="Inside Liverpool Powerhouse during the RoboLeaders event" width={900} height={1200} style={{aspectRatio:"4 / 3", objectFit:"contain", background:"#102b25"}} />
+            <Image src="/springle-roboleaders-event-sign.jpg" alt="Amazon RoboLeaders welcome display at Liverpool Powerhouse" width={1200} height={900} style={{aspectRatio:"4 / 3", objectFit:"cover"}} />
           </figure>
           <div><h3>A hands-on introduction to robotics</h3>
             <p>The event brought Year 7 and 8 students from south-west Sydney face to face with robotics. Thank you to the organisers and everyone who stopped by our stand to ask questions and see a service robot up close.</p>
