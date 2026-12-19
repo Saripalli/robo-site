@@ -4,7 +4,7 @@ import styles from "../styles/SpringleHome.module.css";
 
 const coverage = [
   {
-    title: "Interview with Tech Entrepreneur: Shynitha",
+    title: "Interview with tech entrepreneur Shynithha Shyamsunder",
     label: "Empowered BWB • April 2026",
     href: "https://empoweredbwb.com/2026/04/13/interview-with-tech-entrepreneur-shynitha/",
     action: "Read the interview",
@@ -29,7 +29,7 @@ export default function Press() {
       <div className={styles.editorialGrid}>
         <article className={styles.editorialCard}>
           <figure>
-            <Image src="/springle-roboleaders-showcase.jpg" alt="Springle Robotics founder Shynitha beside a service robot" width={1200} height={900} style={{aspectRatio:"4 / 3", objectFit:"cover", objectPosition:"50% 34%"}} />
+            <Image src="/springle-roboleaders-showcase.jpg" alt="Springle Robotics founder Shynithha Shyamsunder beside a service robot" width={1200} height={900} style={{aspectRatio:"4 / 3", objectFit:"cover", objectPosition:"50% 34%"}} />
           </figure>
           <div><h3>What can a service robot do?</h3>
             <p>We exhibited at Amazon RoboLeaders at Liverpool Powerhouse to show how service robots can help with everyday work, like carrying orders and clearing dishes, so staff can spend more time with guests.</p>
