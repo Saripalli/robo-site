@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="title desc"><title id="title">Hard-floor scrubbing</title><desc id="desc">An illustrative compact floor-scrubbing robot makes a pass across the tiled floor of a high-ceilinged lobby. This is not a specific model.</desc>
+<defs>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#ede5cf"/><stop offset="1" stop-color="#faf4e3"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#c6d7c4"/><stop offset="1" stop-color="#e2e7cf"/></linearGradient>
+</defs>
+<path fill="#f3ecd7" d="M0 0h720v440H0z"/>
+<path fill="#26483d" d="M0 0h238v286H0z"/>
+<path fill="#335849" d="M0 0h72v286H0z"/>
+<path fill="#a98953" d="M72 0h3v279h-3zm115 0h3v281h-3z"/>
+<path d="M83 252V146a48 48 0 0 1 96 0v106Z" fill="#14382f" stroke="#c8aa73" stroke-width="3"/>
+<path d="M99 245V149a32 32 0 0 1 64 0v96Z" fill="#456859"/>
+<path fill="#fcf4de" d="M224 0h496v286H224z"/>
+<path fill="url(#glass)" stroke="#b6a481" stroke-width="3" d="M261 264V113a61 61 0 0 1 122 0v151zM407 264V113a61 61 0 0 1 122 0v151zM553 264V113a61 61 0 0 1 122 0v151z"/>
+<g stroke="#b3a183" stroke-width="3" fill="none"><path d="M322 54v211m-61-106h122M468 54v211m-61-106h122M614 54v211m-61-106h122"/></g>
+<g stroke="#f7f5e6" stroke-width="2" opacity=".75"><path d="m274 115 44-44m-44 56 33-33m114 23 42-42m-42 55 20-20m126 8 40-40m-40 53 28-28"/></g>
+<path fill="#ad9567" d="M225 262h495v11H225z"/>
+<path fill="url(#floor)" d="M0 273h720v167H0z"/>
+<g stroke="#c7b69b" stroke-width="1.25" fill="none"><path d="m180 274-86 166m178-166-42 166m137-166 3 166m91-166 55 166m36-166 117 166m-28-166 79 82M0 304h720M0 349h720M0 414h720"/></g>
+<path d="M135 347c65-24 162-37 285-30l-13 52c-96-12-194 0-285 26Z" fill="#a9c2ac" opacity=".6"/>
+<path d="M154 352c76-23 147-28 222-25m-249 56c90-27 175-32 249-26" stroke="#fffdf3" stroke-width="2" fill="none"/>
+<g transform="translate(107 207)"><path d="M-9 54h53l-8 39H0Z" fill="#b08853"/><path d="M19 55c-1-29 6-54 25-70m-25 70C13 31 3 22-12 17m30 38C27 27 38 21 49 21" stroke="#305644" stroke-width="4" fill="none"/><path d="M25 15C18 2 30-17 46-19c2 15-5 32-21 34ZM10 37C-6 40-18 26-18 14 0 11 10 20 10 37Zm23-4c5-15 14-18 27-13-5 13-16 18-27 13Z" fill="#53755c"/></g>
+<g transform="translate(385 275)">
+<ellipse cx="80" cy="85" rx="111" ry="20" fill="#274438" opacity=".19"/>
+<ellipse cx="38" cy="82" rx="34" ry="10" fill="#a98953" stroke="#e5c587" stroke-width="2"/>
+<path d="M-9 63C-10 50 9 36 33 34l124 3c22 1 39 11 39 26v9c0 9-15 18-34 20H26C8 92-9 83-9 75Z" fill="#173b33"/>
+<path d="M11 58v-9c0-19 18-35 44-36l88 2c24 0 35 13 37 27l2 17c-10 9-31 15-57 15H51c-19 0-33-5-40-16Z" fill="#3e6b56"/>
+<path d="M35 22c7-6 22-9 31-9l74 2c24 0 35 11 38 23-23 9-108 11-143-1Z" fill="#e6dcc0"/>
+<path d="M49 35c40 8 94 6 119-1" fill="none" stroke="#fbf1d7" stroke-width="2"/>
+<path d="M104 26v-8c0-5 4-8 9-8h17c5 0 8 3 8 7v9c-9 4-27 4-34 0Z" fill="#183c33"/><path d="M112 20h17" stroke="#d2af6e" stroke-width="2" stroke-linecap="round"/>
+<path d="M153 65h21" stroke="#d2af6e" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path d="M331 307v19m-9-10h18m-45 52v13m-6-7h12" stroke="#a58349" stroke-width="2" stroke-linecap="round"/>
+</svg>
