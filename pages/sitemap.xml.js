@@ -7,6 +7,16 @@ export async function getServerSideProps({ res }) {
     "",
     "/catalog",
     "/case-studies",
+    "/case-studies/kikato-cafe",
+    "/case-studies/robot-ready",
+    "/case-studies/slope",
+    "/case-studies/mall-marketing",
+    "/case-studies/hosp",
+    "/move",
+    "/clean",
+    "/care",
+    "/faqs",
+    "/press",
   ];
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

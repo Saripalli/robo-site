@@ -26,7 +26,7 @@ export default function Press() {
   return (
     <>
       <Head>
-        <title>Press & Media | Springle Robotics</title>
+        <title>Press & Events | Springle Robotics</title>
         <meta
           name="description"
           content="Explore media coverage, articles and press mentions about Springle Robotics and service robots in Australia."
@@ -38,7 +38,7 @@ export default function Press() {
           
           {/* Page Title */}
           <h1 style={{ color: "#2E7D32", fontSize: 36, marginBottom: 16 }}>
-            Press & Media
+            Press & Events
           </h1>
 
           <p style={{ color: "#444", fontSize: 18, marginBottom: 30 }}>
@@ -88,7 +88,7 @@ export default function Press() {
                   textDecoration: "underline",
                 }}
               >
-                Read full article →
+                {article.type === "Social" ? "Watch on Instagram →" : "Read full article →"}
               </a>
             </div>
           ))}
