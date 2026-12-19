@@ -1,59 +1,38 @@
 import Image from "next/image";
-import { useState } from "react";
+import Link from "next/link";
 import styles from "../styles/SpringleHome.module.css";
-
-const links = [
-  ["#solutions", "Solutions"], ["#ways-to-work", "Ways to work"], ["#case-studies", "Our work"],
-  ["/catalog", "Catalogue"], ["/press", "Press"], ["#consult", "Book an assessment"],
-];
 
 const engagementOptions = [
   {
     title: "Robot as a Service",
     subtitle: "A managed rental",
     copy: "Put robots to work without buying the equipment upfront. We agree the rental term, deployment, training and ongoing support around your site and fleet.",
-    cta: "Discuss rental",
+    cta: "Discuss rental", interest: "rental",
   },
   {
     title: "Outright purchase",
     subtitle: "Own your robots",
     copy: "Buy the robots that fit your operation. We can help with setup, staff training and a Springle Care plan for ongoing maintenance and support.",
-    cta: "Discuss purchase",
+    cta: "Discuss purchase", interest: "purchase",
   },
   {
     title: "Site fit assessment",
     subtitle: "Start with the workflow",
     copy: "Not sure where to start? We walk the site, review routes and workloads, and recommend whether a robot trial makes sense before you commit.",
-    cta: "Book an assessment",
+    cta: "Book an assessment", interest: "assessment",
   },
 ];
 
 export default function SpringleHomeLead() {
-  const [menu, setMenu] = useState(false);
   return (
     <>
-      <a className={styles.skip} href="#main-content">Skip to content</a>
-      <header className={styles.header}>
-        <div className={styles.navWrap}>
-          <a className={styles.brand} href="/" aria-label="Springle Robotics home">
-            <Image src="/logo.png" width={52} height={52} alt="" />
-            <span>Springle Robotics</span>
-          </a>
-          <button className={styles.menu} type="button" aria-expanded={menu} aria-controls="springle-nav" onClick={() => setMenu(!menu)}>{menu ? "Close" : "Menu"}</button>
-          <nav id="springle-nav" aria-label="Main navigation" className={menu ? styles.navOpen : styles.nav}>
-            {links.map(([href,label]) => (
-              <a key={href} href={href} onClick={() => setMenu(false)} className={href === "#consult" ? styles.navCta : undefined}>{label}</a>
-            ))}
-          </nav>
-        </div>
-      </header>
-      <section id="main-content" className={styles.hero}>
+      <section className={styles.hero}>
         <div className={styles.heroCopy}>
           <p className={styles.eyebrow}>Intelligent Automation. Measurable Outcomes.</p>
           <h1>Robotics built around your operations.</h1>
           <p>Managed robotics for hospitality and facilities teams. We assess your site, trial the workflow and support your team after deployment.</p>
           <div className={styles.actions}>
-            <a className={styles.cta} href="#consult">Book a site assessment</a>
+            <Link className={styles.cta} href="/?enquiry=assessment#consult">Book a site assessment</Link>
             <a className={styles.heroLink} href="#case-studies">See our work</a>
           </div>
         </div>
@@ -62,6 +41,13 @@ export default function SpringleHomeLead() {
           <span>Illustrative image</span>
         </div>
       </section>
+      <aside className={styles.proofStrip} aria-label="Customer pilot result">
+        <div>
+          <p className={styles.eyebrow}>One-month Sydney café pilot</p>
+          <p><strong>1.5 staff hours saved per day</strong> <span>reported in Springle’s Kikato pilot. Results vary by site.</span></p>
+        </div>
+        <Link className={styles.textLink} href="/case-studies/kikato-cafe">Read the café case study →</Link>
+      </aside>
       <section id="solutions" className={styles.section}>
         <p className={styles.eyebrow}>Our solutions</p>
         <h2>Robots for the work your team does every day.</h2>
@@ -69,12 +55,12 @@ export default function SpringleHomeLead() {
           <article className={styles.card}>
             <div className={styles.product}><Image src="/Butlerbot.jpeg" width={174} height={145} alt="Springle delivery robot" /></div>
             <div><p className={styles.eyebrow}>Delivery &amp; dish clearance</p><h3>Springle Move</h3>
-            <p>Clear dishes and deliver food, room-service orders, guest amenities and supplies around hotels, restaurants and venues.</p></div>
+            <p>Clear dishes and deliver food, room-service orders, guest amenities and supplies around hotels, restaurants and venues.</p><Link className={styles.textLink} href="/move">Explore Springle Move →</Link></div>
           </article>
           <article className={styles.card}>
-            <div className={styles.product}><Image src="/Scrubberbot.jpeg" width={174} height={145} alt="Springle commercial cleaning robot" /></div>
+            <div className={styles.product}><Image src="/clean-scrub.svg" width={174} height={145} alt="Illustration of commercial floor scrubbing" /></div>
             <div><p className={styles.eyebrow}>Large-space commercial cleaning</p><h3>Springle Clean</h3>
-            <p>Clean floors in hotel lobbies, restaurants, sports complexes, shopping centres, universities and warehouses.</p></div>
+            <p>From scrubbing hard floors to sweeping warehouses and vacuuming commercial carpet, we assess your site and recommend the right robot for the job.</p><Link className={styles.textLink} href="/clean">Explore Springle Clean →</Link></div>
           </article>
         </div>
         <article className={styles.card} id="springle-care" style={{ marginTop: "1.25rem", background: "#e8ede5" }}>
@@ -88,6 +74,7 @@ export default function SpringleHomeLead() {
             <p className={styles.eyebrow}>Maintenance &amp; support</p>
             <h3>Springle Care</h3>
             <p><strong>Keep your robots ready for the next shift.</strong> Springle Care is our aftercare service for Springle robots. We help prevent avoidable downtime with planned servicing and routine checks. If a robot stops behaving as expected, we help your team troubleshoot and coordinate repairs when needed. We agree the service schedule and support coverage with you upfront.</p>
+            <Link className={styles.textLink} href="/care">Explore Springle Care →</Link>
           </div>
         </article>
       </section>
@@ -96,12 +83,12 @@ export default function SpringleHomeLead() {
           <p className={styles.eyebrow}>Ways to work with Springle</p>
           <h2>Rent, buy or assess the fit first.</h2>
           <div className={styles.steps}>
-            {engagementOptions.map(({ title, subtitle, copy, cta }) => (
+            {engagementOptions.map(({ title, subtitle, copy, cta, interest }) => (
               <div key={title}>
                 <p className={styles.eyebrow} style={{ marginBottom: ".55rem", color: "#4e654d" }}>{subtitle}</p>
                 <h3>{title}</h3>
                 <p>{copy}</p>
-                <a href="#consult" style={{ display: "inline-block", marginTop: "1rem", color: "var(--evergreen)", fontWeight: 700, textUnderlineOffset: ".25rem" }}>{cta} <span aria-hidden="true">→</span></a>
+                <Link className={styles.textLink} href={`/?enquiry=${interest}#consult`}>{cta} <span aria-hidden="true">→</span></Link>
               </div>
             ))}
           </div>
