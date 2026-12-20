@@ -5,13 +5,17 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 
 export default async function handler(req, res) {
   if (req.method !== "POST") {
-    return res.status(405).json({ message: "Method not allowed" });
+    return res.status(405).json({
+      message: "Method not allowed",
+    });
   }
 
-  const { name, phone, email, org, location, description } = req.body;
+  const { name, phone, email, org, location, description } = req.body || {};
 
   if (!name || !phone || !email) {
-    return res.status(400).json({ message: "Missing required fields" });
+    return res.status(400).json({
+      message: "Missing required fields",
+    });
   }
 
   // Escape user input before inserting it into HTML.
@@ -25,7 +29,7 @@ export default async function handler(req, res) {
     })[char]);
 
   try {
-    await resend.emails.send({
+    const { data, error } = await resend.emails.send({
       from: "Springle Robotics <info@mail.springlerobotics.com.au>",
       to: ["Info@springlerobotics.com.au"],
       replyTo: email,
@@ -51,11 +55,22 @@ Message: ${description || "N/A"}
       `,
     });
 
+    if (error) {
+      console.error("Resend API error:", error);
+
+      return res.status(500).json({
+        message: "Failed to send email",
+      });
+    }
+
+    console.log("Resend email accepted:", data?.id);
+
     return res.status(200).json({
       message: "Enquiry sent successfully",
     });
+
   } catch (error) {
-    console.error("Resend error:", error);
+    console.error("Resend unexpected error:", error);
 
     return res.status(500).json({
       message: "Failed to send email",
